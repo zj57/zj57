@@ -7,22 +7,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://zj57.github.io/lab/neural/"><img src="./showcase/neural.svg" width="100%" alt="界线 · 神经网络实验室"></a>
-      <p><strong><a href="https://zj57.github.io/lab/neural/">界线 · 神经网络</a></strong></p>
+      <a href="https://zj57.github.io/neural-boundary/"><img src="./showcase/neural.svg" width="100%" alt="界线 · 神经网络实验室"></a>
+      <p><strong><a href="https://zj57.github.io/neural-boundary/">界线 · 神经网络</a></strong></p>
       <p>加几个样本，观察模型怎样重新划分边界。</p>
-      <a href="https://zj57.github.io/lab/neural/">开始训练 ↗</a>　<a href="https://github.com/zj57/zj57.github.io/tree/main/lab/neural">源码</a>
+      <a href="https://zj57.github.io/neural-boundary/">开始训练 ↗</a>　<a href="https://github.com/zj57/neural-boundary">项目仓库</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://zj57.github.io/lab/route/"><img src="./showcase/route.svg" width="100%" alt="寻径 · 仓储路径规划"></a>
-      <p><strong><a href="https://zj57.github.io/lab/route/">寻径 · 强化学习</a></strong></p>
+      <a href="https://zj57.github.io/warehouse-q-learning/"><img src="./showcase/route.svg" width="100%" alt="寻径 · 仓储路径规划"></a>
+      <p><strong><a href="https://zj57.github.io/warehouse-q-learning/">寻径 · 强化学习</a></strong></p>
       <p>调整货架布局，比较机器人路线和最低成本路线。</p>
-      <a href="https://zj57.github.io/lab/route/">规划路线 ↗</a>　<a href="https://github.com/zj57/zj57.github.io/tree/main/lab/route">源码</a>
+      <a href="https://zj57.github.io/warehouse-q-learning/">规划路线 ↗</a>　<a href="https://github.com/zj57/warehouse-q-learning">项目仓库</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://zj57.github.io/lab/inbox/"><img src="./showcase/inbox.svg" width="100%" alt="分流 · 智能工单台"></a>
-      <p><strong><a href="https://zj57.github.io/lab/inbox/">分流 · 文本分类</a></strong></p>
+      <a href="https://zj57.github.io/ticket-triage/"><img src="./showcase/inbox.svg" width="100%" alt="分流 · 智能工单台"></a>
+      <p><strong><a href="https://zj57.github.io/ticket-triage/">分流 · 文本分类</a></strong></p>
       <p>批量分类，复核得分偏低的工单，纠正并重新训练。</p>
-      <a href="https://zj57.github.io/lab/inbox/">处理工单 ↗</a>　<a href="https://github.com/zj57/zj57.github.io/tree/main/lab/inbox">源码</a>
+      <a href="https://zj57.github.io/ticket-triage/">处理工单 ↗</a>　<a href="https://github.com/zj57/ticket-triage">项目仓库</a>
     </td>
   </tr>
 </table>
