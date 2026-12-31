@@ -3,8 +3,8 @@
 ### 产品案例
 
 <p align="center">
-  <a href="./personal.md"><img src="./showcase/personal-cover.webp" width="49%" alt="拾序 · 个人版 · 会议纪要与调研"></a>
-  <a href="./company.md"><img src="./showcase/company-cover.webp" width="49%" alt="拾序 · 公司版 · 工程资料预审"></a>
+  <a href="./personal.md"><img src="./showcase/personal-cover.webp?v=2" width="49%" alt="拾序 · 个人版 · 会议纪要与调研"></a>
+  <a href="./company.md"><img src="./showcase/company-cover.webp?v=2" width="49%" alt="拾序 · 公司版 · 工程资料预审"></a>
 </p>
 
 [**拾序 · 个人版**](./personal.md)　提取待办，回查调研来源。<br>
