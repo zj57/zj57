@@ -13,11 +13,13 @@
 ### 交互作品
 
 <p align="center">
-  <a href="https://zj57.github.io/studio/?app=desk"><img src="./showcase/desk-cover.webp" width="32%" alt="云帆 Work · 报修协作"></a>
-  <a href="https://zj57.github.io/studio/?app=story"><img src="./showcase/story-cover.webp" width="32%" alt="故事工坊 · 分章写作"></a>
-  <a href="https://zj57.github.io/studio/?app=map"><img src="./showcase/map-cover.webp" width="32%" alt="作品星图 · 3D 关系图"></a>
+  <a href="https://zj57.github.io/first-glance/"><img src="./showcase/first-glance-cover.webp" width="49%" alt="第一眼 · 首击测试"></a>
+  <a href="https://zj57.github.io/studio/?app=desk"><img src="./showcase/desk-cover.webp" width="49%" alt="云帆 Work · 报修协作"></a><br>
+  <a href="https://zj57.github.io/studio/?app=story"><img src="./showcase/story-cover.webp" width="49%" alt="故事工坊 · 分章写作"></a>
+  <a href="https://zj57.github.io/studio/?app=map"><img src="./showcase/map-cover.webp" width="49%" alt="作品星图 · 3D 关系图"></a>
 </p>
 
+[**第一眼**](https://zj57.github.io/first-glance/)　用首击热力图比较两版按钮文案。<br>
 [**云帆 Work**](https://zj57.github.io/studio/?app=desk)　从接单到验收，处理一次报修。<br>
 [**故事工坊**](https://zj57.github.io/studio/?app=story)　续写《雾港来信》，导出文稿。<br>
 [**作品星图**](https://zj57.github.io/studio/?app=map)　拖动星图，找出作品之间的联系。
