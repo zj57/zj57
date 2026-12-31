@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200">
+  <title>轻记 · 慢病管理</title>
+  <rect width="560" height="200" rx="15" fill="#091c24"/>
+  <g stroke="#7dd3fc" stroke-opacity=".27" fill="none">
+    <path d="M36 38 H102 M458 162 H524"/>
+    <path d="M36 162 H46 M41 157 V167 M514 38 H524 M519 33 V43"/>
+  </g>
+  <g transform="translate(120 0)"><g transform="translate(92 92) rotate(-90)">
+                  <circle r="40" fill="none" stroke="#17303a" stroke-width="11" />
+                  <circle r="40" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="150.8" />
+                </g>
+                <text x="92" y="90" text-anchor="middle" font-size="21" font-weight="700" fill="#f4f7ff" font-family="Arial, sans-serif">2/5</text>
+                <text x="92" y="110" text-anchor="middle" font-size="10" fill="#8fa8b8" font-family="Arial, sans-serif">今日进度</text>
+                <g>
+                  <circle cx="164" cy="56" r="5" fill="#7dd3fc" />
+                  <rect x="178" y="52" width="88" height="8" rx="4" fill="#284655" />
+                  <circle cx="164" cy="78" r="5" fill="#7dd3fc" />
+                  <rect x="178" y="74" width="68" height="8" rx="4" fill="#284655" />
+                  <circle cx="164" cy="100" r="5" fill="none" stroke="#557888" stroke-width="1.6" />
+                  <rect x="178" y="96" width="80" height="8" rx="4" fill="#17303a" />
+                </g>
+                <g>
+                  <line x1="162" y1="168" x2="292" y2="168" stroke="#29424f" stroke-width="1" />
+                  <rect x="166" y="152" width="10" height="16" rx="3" fill="#2f697f" />
+                  <rect x="184" y="146" width="10" height="22" rx="3" fill="#2f697f" />
+                  <rect x="202" y="156" width="10" height="12" rx="3" fill="#2f697f" />
+                  <rect x="220" y="140" width="10" height="28" rx="3" fill="#2f697f" />
+                  <rect x="238" y="150" width="10" height="18" rx="3" fill="#2f697f" />
+                  <rect x="256" y="144" width="10" height="24" rx="3" fill="#2f697f" />
+                  <rect x="274" y="156" width="10" height="12" rx="3" fill="#7dd3fc" />
+                </g>
+                <path d="M168 128 H286" stroke="#162c36" stroke-width="1" /></g>
+</svg>

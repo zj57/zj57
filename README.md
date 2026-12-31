@@ -19,6 +19,49 @@
   </tr>
 </table>
 
+### [交互作品 ↗](https://zj57.github.io/#studio)
+
+六个浏览器演示，使用示例数据。无需账号，刷新页面即可重新体验。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=bud"><img src="./showcase/studio-bud.svg" width="100%" alt="新芽 · 植物养护"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=bud">新芽 · 植物养护 ↗</a></strong></p>
+      看看绿萝为什么发黄，安排今天的养护。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=care"><img src="./showcase/studio-care.svg" width="100%" alt="轻记 · 慢病管理"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=care">轻记 · 慢病管理 ↗</a></strong></p>
+      记一顿午餐，看今日进度和一周趋势。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=lens"><img src="./showcase/studio-lens.svg" width="100%" alt="植鉴 · 病害评测"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=lens">植鉴 · 病害评测 ↗</a></strong></p>
+      找出两处误判，比较准确率和 F1。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=desk"><img src="./showcase/studio-desk.svg" width="100%" alt="云帆 Work · 报修协作"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=desk">云帆 Work · 报修协作 ↗</a></strong></p>
+      切换员工和 IT 身份，跟进报修和验收。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=story"><img src="./showcase/studio-story.svg" width="100%" alt="故事工坊 · 分章写作"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=story">故事工坊 · 分章写作 ↗</a></strong></p>
+      续写《雾港来信》，导出 Markdown 文稿。
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zj57.github.io/studio/?app=map"><img src="./showcase/studio-map.svg" width="100%" alt="作品星图 · 3D 关系图"></a>
+      <p><strong><a href="https://zj57.github.io/studio/?app=map">作品星图 · 3D 关系图 ↗</a></strong></p>
+      转动星图，看看 12 个项目如何相连。
+    </td>
+  </tr>
+</table>
+
 ### [AI 实验室 ↗](https://zj57.github.io/#projects)
 
 两个能直接上手的实验。路线规划和工单分类的推理都在浏览器里完成，无需账号或 API 密钥。
