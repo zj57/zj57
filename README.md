@@ -1,27 +1,40 @@
-[![ZJ57 · AI 产品设计与实践，点击进入交互作品集](./portfolio.png)](https://zj57.github.io/)
+[![ZJ57 · AI 产品设计与实践，点击进入交互作品集](./profile.svg)](https://zj57.github.io/)
 
-### [AI 实验室 ↗](https://zj57.github.io/#projects)
-
-我在学习做 AI 产品。这里有三个能直接上手的实验，训练和推理都在浏览器里完成，无需账号或 API 密钥。
+### 拾序 · 工作助手
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://zj57.github.io/neural-boundary/"><img src="./showcase/neural.svg" width="100%" alt="界线 · 神经网络实验室"></a>
-      <p><strong><a href="https://zj57.github.io/neural-boundary/">界线 · 神经网络</a></strong></p>
-      <p>加几个样本，观察模型怎样重新划分边界。</p>
-      <a href="https://zj57.github.io/neural-boundary/">开始训练 ↗</a>　<a href="https://github.com/zj57/neural-boundary">项目仓库</a>
+    <td width="50%" valign="top">
+      <a href="./personal.md"><img src="./showcase/personal.png" width="100%" alt="拾序 · 工作助手个人版"></a>
+      <p><strong><a href="./personal.md">拾序 · 工作助手 · 个人版</a></strong></p>
+      <p>从纪要提取待办。用公开查询词对比五款 AI 办公产品，按编号核对来源，下载带原文链接的报告。</p>
+      <a href="./personal.md">查看案例</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="./company.md"><img src="./showcase/company.png" width="100%" alt="拾序 · 工作助手公司版"></a>
+      <p><strong><a href="./company.md">拾序 · 工作助手 · 公司版</a></strong></p>
+      <p>按已启用规范预审三份本地资料，不联网检索。回查原文，完成人工复核后导出报告和清单。</p>
+      <a href="./company.md">查看案例</a>
+    </td>
+  </tr>
+</table>
+
+### [AI 实验室 ↗](https://zj57.github.io/#projects)
+
+两个能直接上手的实验。路线规划和工单分类的推理都在浏览器里完成，无需账号或 API 密钥。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://zj57.github.io/warehouse-q-learning/"><img src="./showcase/route.svg" width="100%" alt="寻径 · 仓储路径规划"></a>
       <p><strong><a href="https://zj57.github.io/warehouse-q-learning/">寻径 · 强化学习</a></strong></p>
       <p>调整货架布局，比较机器人路线和最低成本路线。</p>
       <a href="https://zj57.github.io/warehouse-q-learning/">规划路线 ↗</a>　<a href="https://github.com/zj57/warehouse-q-learning">项目仓库</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://zj57.github.io/ticket-triage/"><img src="./showcase/inbox.svg" width="100%" alt="分流 · 智能工单台"></a>
       <p><strong><a href="https://zj57.github.io/ticket-triage/">分流 · 文本分类</a></strong></p>
-      <p>批量分类，复核得分偏低的工单，纠正并重新训练。</p>
+      <p>批量分类，复核得分偏低的工单并纠正分类。</p>
       <a href="https://zj57.github.io/ticket-triage/">处理工单 ↗</a>　<a href="https://github.com/zj57/ticket-triage">项目仓库</a>
     </td>
   </tr>
